@@ -6,7 +6,7 @@
 Датчик BMP280 (I2C): температура и атмосферное давление. Публикует на ресурсную шину
 `core_state` только доступность и значения; веб-страница и терминал — только просмотр.
 
-- **Репозиторий:** https://github.com/Arcanum753/bmp280
+- **Репозиторий:** https://github.com/Arcanum753/module_bmp280
 - **Папка:** `src/module_bmp280/`
 - **Флаг активации:** `MODULE_BMP280` (генерируется в `src/modules_defines.h` из `src_filter`)
 - **Registry:** `object=module_bmp280`, `define=MODULE_BMP280`, `namespace=bmp280`,
