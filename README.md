@@ -1,6 +1,6 @@
 # module_bmp280
 
-Модуль датчика BMP280 для прошивки [avr-fota](https://github.com/Arcanum753/avr-fota).
+Модуль датчика BMP280 для прошивки [EspModular-Core](https://github.com/Arcanum753/EspModular-Core).
 
 ## Description
 
